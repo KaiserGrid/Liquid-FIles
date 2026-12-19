@@ -1,0 +1,6 @@
+{
+  "name": "Liquid Files",
+  "description": "Ultimate Android File Explorer with Liquid Glass design, fuzzy search, sorting, and Google Drive integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
